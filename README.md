@@ -73,9 +73,3 @@ Euler+Simple can also be used, but I have found this to be more likely to sing t
 
 # Yellow Nodes - Intermediary Audio Outputs
  - Typically bypassed. These can be enabled if you want to generate an audio file to check the quality of each pass as it generates, or to get a preview before the final result - keep in mind these are typically lower quality than the final output
-
-
-
-
-
-Typically bypassed. These can be enabled if you want to generate an audio file to check the quality of each pass as it generates, or to get a preview before the final result - keep in mind these are typically lower quality than the final output
