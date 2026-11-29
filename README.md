@@ -1,7 +1,15 @@
 # ComfyUI-3-step-Music-Generator-AceStep-YuE2-
 a 3 step workflow using AceStep and then YuE2 Cover twice to generate a song with high variance, and high quality
 
-Three-Step Music Generator
+
+I have done much experimenting with both Ace,Step and Yue2 models, and found that each had a quality the other lacked. To fix this, i created this workflow.
+
+AceStep provides the initial melody and base track, as it seems to have a more dynamic range when generating
+
+As AceStep tends to have a much more compressed sound, the song then goes through 2 YuE2 passes to increase the quality of the final output
+
+
+## Three-Step Music Generator
 
 AceStep v1.5 XL SFT BF16 -> YuE2 Cover -> YuE2 Cover
 
