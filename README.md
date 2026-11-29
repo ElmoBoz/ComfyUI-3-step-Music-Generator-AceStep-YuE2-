@@ -1,12 +1,17 @@
 # ComfyUI-3-step-Music-Generator-AceStep-YuE2-
-a 3 step workflow using AceStep and then YuE2 Cover twice to generate a song with high variance, and high quality
-
+## a 3 step workflow using AceStep and then YuE2 Cover twice to generate a song with high variance, and high quality
+## Recommended to have at least 16GB VRAM for this workflow
 
 I have done much experimenting with both Ace,Step and Yue2 models, and found that each had a quality the other lacked. To fix this, i created this workflow.
 
 AceStep provides the initial melody and base track, as it seems to have a more dynamic range when generating
 
 As AceStep tends to have a much more compressed sound, the song then goes through 2 YuE2 passes to increase the quality of the final output
+
+The only consequence is that this takes this takes (at least on a 4060Ti 16GB) about 2 minutes for every minute of audio in the final output
+
+## All of the below notes are also included in a text-node in the workflow
+## There is also a simplified guide in purple for those unsure of what to tweak when starting out
 
 
 # Three-Step Music Generator
