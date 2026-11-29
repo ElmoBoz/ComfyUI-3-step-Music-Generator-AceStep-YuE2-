@@ -2,7 +2,7 @@
 ## a 3 step workflow using AceStep and then YuE2 Cover twice to generate a song with high variance, and high quality
 ## Recommended to have at least 16GB VRAM for this workflow
 
-I have done much experimenting with both Ace,Step and Yue2 models, and found that each had a quality the other lacked. To fix this, i created this workflow.
+I have done much experimenting with both AceStep and Yue2 models, and found that each had a quality the other lacked. To fix this, i created this workflow.
 
 AceStep provides the initial melody and base track, as it seems to have a more dynamic range when generating
 
