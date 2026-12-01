@@ -22,7 +22,7 @@ The only consequence is that this takes this takes (at least on a 4060Ti 16GB) a
 # Green Nodes - Prompts
 
 ## - **AceStep Lyrics**
- - descriptors can be used in section titles, eg. "[Chorus - harsh vocals, distorted guitar, fast drums]" in this first Ace Step
+ - descriptors can optionally be used in section titles, eg. "[Chorus - harsh vocals, distorted guitar, fast drums]" in this first Ace Step. Keep in mind this may increase the number of tries to get a good output. Otherwise, use the same lyrics as the YuE2 prompt.
 
 ## - **YuE2 Lyrics (both steps)**
  - Use the same lyrics, but without descriptors in the section titles, eg. "[Chorus]".
